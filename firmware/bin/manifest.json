@@ -1,0 +1,9 @@
+{
+    "version": "buddy-open 1.0.0",
+    "chip": "esp32s3",
+    "files": {
+        "bootloader.bin": "2e4058ab67f3616486145006bef5cc34743b296cfa97e52596ecbd271ac5d68f",
+        "buddy.bin": "6cc7b6b44615b7ac9ba7ba3cf3d46ab926f357617ff2a1868ee3e53a01d8955d",
+        "partition-table.bin": "b5f42b3c278d926090f63b5a5f7043fe0ddacd8ec1ae169b2d8645602e2b055d"
+    }
+}
